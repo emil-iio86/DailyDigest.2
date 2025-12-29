@@ -1,0 +1,7 @@
+{
+  "name": "Pixel Food Pulse",
+  "description": "A smart nutrition assistant that uses Gemini AI to scan meals and track healthy metrics, providing daily and monthly reports to improve your lifestyle quality.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
